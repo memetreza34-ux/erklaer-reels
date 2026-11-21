@@ -118,10 +118,14 @@ export async function buildYoutubeRenderPlan(projectDirectory) {
   if (!Number.isFinite(durationSeconds) || durationSeconds <= 0) throw new Error('Ungültige Renderdauer.');
 
   const sounds = await prepareSounds(projectDir, renderPlan, images);
+  const meta = (await exists(path.join(techDir, 'video.json'))) ? await readJson(path.join(techDir, 'video.json')) : null;
+  const isShort = meta?.format === 'shorts-9x16' || meta?.aspectRatio === '9:16' || (meta?.resolution?.height > meta?.resolution?.width);
+  const width = meta?.resolution?.width ?? (isShort ? 1080 : 1920);
+  const height = meta?.resolution?.height ?? (isShort ? 1920 : 1080);
   return {
     version: 2,
-    width: 1920,
-    height: 1080,
+    width,
+    height,
     fps: 30,
     durationSeconds,
     audioFile,

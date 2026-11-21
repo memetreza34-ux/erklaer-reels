@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 13,
+  "productionRulesVersion": 5,
+  "visualPolicyVersion": 5,
+  "designQualityVersion": 1,
+  "adaptivePacingVersion": 3,
+  "scriptOpeningPolicyVersion": 1,
+  "scriptQualityPolicyVersion": 1,
+  "sceneIllustrationPolicyVersion": 2,
+  "topicVisualRelevancePolicyVersion": 1,
+  "visualFlexibilityPolicyVersion": 1,
+  "endHoldPolicyVersion": 1,
+  "coverPolicyVersion": 2,
+  "assetGenerationPolicyVersion": 2,
+  "videoId": "2026-KW47_warum-darf-die-schweiz-keine-waffen-liefern",
+  "weekFolder": "2026-KW47_16-11_bis_22-11",
+  "topicSlug": "warum-darf-die-schweiz-keine-waffen-liefern",
+  "title": "Warum darf die Schweiz keine Waffen liefern?",
+  "topic": "Schweizer Neutralität und Waffenexporte",
+  "topicCategory": "Geopolitik, Neutralität und Völkerrecht",
+  "topicCoreLink": "Erklärt das Neutralitätsgesetz der Schweiz, den Wiener Kongress 1815 und das Verbot von Waffenweitergaben an Kriegsparteien.",
+  "status": "in-production",
+  "language": "de",
+  "format": "shorts-9x16",
+  "visualStyleId": "serious-minimal-countryball-explainer",
+  "aspectRatio": "9:16",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "targetDurationSeconds": 58,
+  "endingHoldSeconds": 1.25,
+  "renderPolicy": {
+    "endHoldSeconds": 1.25
+  },
+  "endHoldPolicy": {
+    "lastImageMustRemainVisibleAfterLastWord": true
+  },
+  "plannedImageCount": 20,
+  "coverPolicy": {
+    "firstSceneIsCover": false,
+    "firstSceneMustBeNormal": true,
+    "separateCoverRequired": true,
+    "coverExcludedFromTimeline": true,
+    "coverOnlyInExport": true,
+    "thumbnailFile": "03-export/THUMBNAIL.png",
+    "firstVideoImageNumber": 1,
+    "image00Forbidden": true
+  }
+}

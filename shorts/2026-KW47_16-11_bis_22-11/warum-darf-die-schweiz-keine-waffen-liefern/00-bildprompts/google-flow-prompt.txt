@@ -1,0 +1,126 @@
+SHORTS_VISUAL_POLICY_VERSION: 5
+DESIGN_QUALITY_VERSION: 1
+ADAPTIVE_PACING_VERSION: 3
+SCRIPT_OPENING_POLICY_VERSION: 1
+SCENE_ILLUSTRATION_POLICY_VERSION: 2
+TOPIC_VISUAL_RELEVANCE_POLICY_VERSION: 1
+VISUAL_FLEXIBILITY_POLICY_VERSION: 1
+COVER_POLICY_VERSION: 2
+ASSET_GENERATION_POLICY_VERSION: 2
+ACTIVE_STYLE_ID: serious-minimal-countryball-explainer-shorts-9x16
+
+GOOGLE FLOW MASTER PROMPT — Warum darf die Schweiz keine Waffen liefern?
+
+ZIEL
+Erzeuge das Cover (3 Kandidaten → 1 Gewinner) und die 20 Szenenbilder Bild 01 bis Bild 20.
+Format: 9:16 (1080 × 1920 Pixel vertikal für YouTube Shorts / TikTok / Reels).
+Es gibt KEIN separates Bild 00.
+
+==================================================
+COVER KANDIDATEN (3x generieren → bester nach 03-export/THUMBNAIL.png)
+==================================================
+
+KANDIDAT A:
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Main focal illustration: A determined Swiss Countryball with red flag and bold white cross stands centered in the lower third before a colossal, modern Swiss anti-aircraft tank (Oerlikon system) tucked into snowy alpine peaks. Across the gun barrel hangs an enormous glowing red padlock with bold German stencil text: "WAFFEN VERBOTEN!". Dramatic moody sky over the Matterhorn, clean bold dark black outlines, tasteful flat 2D vector styling, balanced mobile legibility in 9:16 vertical. No human figures, no photorealism, no 3D. German text only: "WAFFEN VERBOTEN!".
+
+KANDIDAT B:
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Main focal illustration: Symmetrical vertical composition: An imposing Swiss shield with white cross stands at the center. Behind it, modern missile launchers and tanks are chained down with heavy steel chains. Above the scene in the top third, massive bold yellow German text: "WARUM KEINE WAFFEN?". Flat 2D vector style, bold outlines, serious editorial palette of Swiss red, steel grey and mountain navy. No humans, perfectly round countryball aesthetics. German text only: "WARUM KEINE WAFFEN?".
+
+KANDIDAT C:
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Main focal illustration: A dramatic border crossing in the Alps: German and Spanish Countryballs stand helpless with empty cargo flatbed trucks before a giant red-and-white striped Swiss barrier gate locked shut. Swiss Countryball with border guard peaked cap firmly points to a sign: "STRIKT NEUTRAL". Clean vector lines, flat muted colors, high-contrast 9:16 layout. German text only: "STRIKT NEUTRAL".
+
+==================================================
+GRUPPE 1: BILD 01 BIS 05 (Hook & Ausgangsfrage)
+==================================================
+
+BILD 01 · 9:16
+Audio Anchor: "Die Schweiz baut einige der modernsten Flugabwehrkanonen und"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Swiss Countryball standing proudly in the foreground against majestic Swiss alpine peaks, pointing toward an ultra-modern dual-barrel anti-aircraft gun and stacked olive-green ammunition crates marked with Swiss inspection stamps. Clean graphic 2D vector art, bold black outlines, vibrant red and mountain navy palette, balanced mobile composition. German on-screen text: "MADE IN SWITZERLAND".
+
+BILD 02 · 9:16
+Audio Anchor: "Panzer der Welt. Trotzdem darf sie im Krieg"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Close-up vertical macro shot inside an advanced high-tech Swiss defense factory: robotic arms precisely assembling shiny 35mm armor-piercing anti-aircraft shells on a conveyor belt. Modern industrial minimalist 2D vector graphic. German on-screen text: "PRÄZISIONSTECHNIK".
+
+BILD 03 · 9:16
+Audio Anchor: "keine einzige Patrone an Partner liefern. Aber warum"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. A heavy military ammunition crate sealed with a massive red padlock and yellow police caution tape across the latch. In front, a bold red octagonal stop sign with a crossed-out bullet icon. High-contrast 2D explainer style. German on-screen text: "EXPORT VERBOTEN".
+
+BILD 04 · 9:16
+Audio Anchor: "eigentlich? Der Grund ist die berühmte Schweizer Neutralität."
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Two European Countryballs (Germany with black-red-gold flag, Spain with red-yellow flag) standing outside a massive reinforced bunker door in the Swiss mountains, looking puzzled at a closed gate notice. Flat 2D vector illustration, expressive white countryball eyes. German on-screen text: "KEINE LIEFERUNG".
+
+BILD 05 · 9:16
+Audio Anchor: "Bereits im Jahr 1815 garantierten die europäischen"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Swiss Countryball looking thoughtfully toward the viewer, with a glowing thought bubble containing a glowing golden balance scale over the iconic silhouette of the Swiss Alps. Clean minimalist editorial styling. German on-screen text: "NEUTRALITÄT".
+
+==================================================
+GRUPPE 2: BILD 06 BIS 10 (Historischer Ursprung 1815 & Haager Abkommen)
+==================================================
+
+BILD 06 · 9:16
+Audio Anchor: "Großmächte auf dem Wiener Kongress, dass die Schweiz"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Historical scene 1815: European delegates and monarchs gathered around an ornate treaty desk in Vienna under chandeliers, signing a grand parchment treaty with red wax seals. Antique minimalist 2D styling, warm sepia and royal blue tones. German on-screen text: "WIENER KONGRESS 1815".
+
+BILD 07 · 9:16
+Audio Anchor: "sich niemals an fremden Kriegen beteiligt. Völkerrechtlich"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Historic map of Central Europe from 1815 in 9:16 format: Switzerland is highlighted as a glowing sanctuary surrounded by protective border walls while distant war smoke drifts across surrounding empires. Clean cartographic 2D vector style. German on-screen text: "EWIGE NEUTRALITÄT".
+
+BILD 08 · 9:16
+Audio Anchor: "festgeschrieben ist das im Haager Abkommen von 1907:"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. An ancient legal parchment scroll of the 1907 Hague Convention illuminated on a judge's oak lectern with a wooden gavel resting beside it. Detailed flat 2D legal artwork. German on-screen text: "HAAGER ABKOMMEN 1907".
+
+BILD 09 · 9:16
+Audio Anchor: "Ein neutraler Staat darf im Krieg keine Kriegspartei"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Balanced judicial scale in the center: Left scale pan holds military supplies of one faction, right pan holds supplies of another faction; the scale is perfectly level, guarded by a neutral Swiss seal. Graphic 2D schema. German on-screen text: "GLEICHBEHANDLUNG".
+
+BILD 10 · 9:16
+Audio Anchor: "militärisch bevorzugen. Zusätzlich hat die Schweiz ein extrem"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Swiss Countryball holding two palms out in a firm stopping gesture between two opposing armored armies in the background, denying passage to all. Clean bold outlines, flat colors. German on-screen text: "NICHTEINMISCHUNG".
+
+==================================================
+GRUPPE 3: BILD 11 BIS 15 (Das Kriegsmaterialgesetz & Nichtwiederausfuhr)
+==================================================
+
+BILD 11 · 9:16
+Audio Anchor: "strenges Gesetz erlassen: das Kriegsmaterialgesetz. Wer Waffen"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. The grand neo-renaissance facade of the Swiss Parliament Building (Bundeshaus) in Bern, towering in vertical perspective under dramatic blue sky, with a huge Swiss law book in the foreground. Clean 2D architectural vector art. German on-screen text: "KRIEGSMATERIALGESETZ".
+
+BILD 12 · 9:16
+Audio Anchor: "aus der Schweiz kauft, muss eine sogenannte Nichtwiederausfuhr-Erklärung"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Official treaty desk top-down angle: A formal contract titled "ENDVERBLEIBSERKLÄRUNG" being stamped with a heavy brass stamp leaving an indelible red official seal. Crisp 2D legal document illustration. German on-screen text: "NICHTWIEDERAUSFUHR".
+
+BILD 13 · 9:16
+Audio Anchor: "unterschreiben. Das bedeutet: Weder Deutschland noch andere"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Symbolic visual concept: Heavy iron chains bolt a wooden ammunition crate directly into the concrete floor of a European bunker, symbolizing that the cargo can never legally be moved across borders. Clean graphic 2D vector style. German on-screen text: "VERBINDLICHE KLAUSEL".
+
+BILD 14 · 9:16
+Audio Anchor: "europäische Partner dürfen Schweizer Munition an angegriffene"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. German Countryball sitting atop an armored anti-aircraft tank (Gepard style) looking with disappointment at an open, empty ammunition hatch with an empty battery gauge icon. High-impact 2D editorial storytelling. German on-screen text: "MUNITIONSBLOCKADE".
+
+BILD 15 · 9:16
+Audio Anchor: "Staaten weitergeben – selbst wenn es um reine"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Swiss customs guard Countryball standing resolutely in front of a convoy of olive-green European military transport trucks, holding up a red stop paddle at the alpine border post. Bold graphic 2D vector art. German on-screen text: "EXPORT STOPP".
+
+==================================================
+GRUPPE 4: BILD 16 BIS 20 (Das Dilemma, Marktreaktion & Fazit)
+==================================================
+
+BILD 16 · 9:16
+Audio Anchor: "Selbstverteidigung geht. Für die Schweizer Rüstungsindustrie ist das"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Visual paradox split composition: On one side, gleaming Swiss high-tech defense weapons; on the other side, an industrial factory gate padlocked shut with question marks in the sky. Clean 2D graphic contrast. German on-screen text: "DAS PARADOXON".
+
+BILD 17 · 9:16
+Audio Anchor: "ein gewaltiges Paradoxon. Denn wenn Kunden ihre"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. An international procurement table: Several buyer Countryballs turning their backs on Swiss brochures and signing supply contracts with other European flags (France, Sweden, USA). Dynamic 2D vector composition. German on-screen text: "KUNDEN WECHSELN AB".
+
+BILD 18 · 9:16
+Audio Anchor: "gekauften Waffen im Ernstfall nicht weitergeben dürfen, bestellen"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. An executive desk inside a Swiss defense contractor office: An order ledger book shows falling red graphs and canceled contract stamps beside a window overlooking quiet factory grounds. Editorial 2D infographic styling. German on-screen text: "AUFTRAGSRÜCKGANG".
+
+BILD 19 · 9:16
+Audio Anchor: "sie ihre Rüstungsgüter in Zukunft lieber in anderen"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Swiss Countryball balancing skillfully on a razor-sharp mountain ridge between two deep valleys: one valley filled with international trade, the other with strict constitutional law. Stunning 2D mountain art. German on-screen text: "DER PREIS DER NEUTRALITÄT".
+
+BILD 20 · 9:16
+Audio Anchor: "Ländern. Wahre Neutralität hat eben ihren Preis: Wer neutral"
+Prompt: Independently generate ONE premium vertical 9:16 Serious Minimal Countryball Explainer flat 2D image. Grand final scene in vertical 9:16: Swiss Countryball standing proudly atop the summit of an alpine mountain at sunset, holding the glowing white cross flag high against the twilight sky. Resolute, timeless 2D vector art with bold black outlines and epic mobile clarity. German on-screen text: "STRIKT NEUTRAL".

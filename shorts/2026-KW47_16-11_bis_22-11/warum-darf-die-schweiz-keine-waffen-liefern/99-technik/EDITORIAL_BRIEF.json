@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "viewerPromise": "Verstehe in unter 60 Sekunden, warum die Schweiz trotz hochmoderner Rüstungsindustrie ihren europäischen Partnern keine Munition oder Panzer für die Ukraine weitergeben darf.",
+  "specificHook": "Die Schweiz baut modernste Flugabwehrkanonen und Panzer der Welt – darf aber im Krieg keine einzige Patrone an Partner liefern.",
+  "narrativePayoff": "Wahre Neutralität verbietet jede Bevorzugung einer Kriegspartei, selbst bei reiner Verteidigung. Das schützt die Neutralität, gefährdet aber paradoxerweise die heimische Rüstungsindustrie.",
+  "causeEffectChains": [
+    {
+      "cause": "Wiener Kongress 1815 & Haager Abkommen von 1907 (Abkommen V, Art. 2 und 9)",
+      "mechanism": "Ein neutraler Staat darf im Krieg keine Kriegspartei militärisch bevorzugen oder Rüstungsgüter einseitig bereitstellen.",
+      "effect": "Völkerrechtlich bindende Verpflichtung zur Gleichbehandlung und Nichteinmischung.",
+      "concreteExample": "Verweigerung der Weitergabe von 35mm-Gepard-Munition aus Deutschland an die Ukraine.",
+      "source": "https://www.eda.admin.ch/eda/de/home/aussenpolitik/voelkerrecht/neutralitaet.html"
+    },
+    {
+      "cause": "Schweizer Kriegsmaterialgesetz (KMG, SR 514.51) Art. 22a Nichtwiederausfuhr-Erklärung",
+      "mechanism": "Käufer müssen verbindlich zusichern, Schweizer Rüstungsgüter niemals ohne ausdrückliche Bewilligung des Bundesrates an Dritte weiterzugeben.",
+      "effect": "Bundesrat muss Weitergabeanträge zwingend ablehnen, wenn das Empfängerland in einen bewaffneten Konflikt verwickelt ist.",
+      "concreteExample": "Anträge aus Deutschland, Spanien und Dänemark wurden 2022/2023 formell abgewiesen.",
+      "source": "https://www.fedlex.admin.ch/eli/cc/1998/794_794_794/de"
+    }
+  ],
+  "visualVarietyPlan": {
+    "visualEnvironments": [
+      "Schweizer Alpen & Oerlikon Flugabwehrsystem",
+      "Wiener Kongress 1815 & Haager Abkommen 1907 Archiv",
+      "Bundeshaus Bern & Rüstungsverträge mit Nichtwiederausfuhr-Klausel",
+      "Internationaler Markt & Gipfelpanorama bei Sonnenuntergang"
+    ]
+  }
+}

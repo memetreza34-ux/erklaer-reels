@@ -1,4 +1,4 @@
-import { execFile } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { access, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -457,32 +457,38 @@ export async function generateYoutubeVoiceover(projectDirectory, options = {}) {
       const normalizedTxtPath = path.join(workDir, 'normalized-script.txt');
       await writeFile(normalizedTxtPath, `${normalizedScript}\n`, 'utf8');
 
-      await execFileAsync(
-        localVenvPython,
-        [
-          sprecherPy,
-          '--script',
-          normalizedTxtPath,
-          '--out',
-          tempRawUnstretchedWav,
-          '--voice',
-          config.voice,
-          '--ref-audio',
-          refAudioPath,
-          '--ref-text',
-          config.refText,
-          '--temperature',
-          String(config.temperature ?? 0.7),
-          '--max-pause',
-          String(config.preStretchMaxPauseSeconds ?? 0.285),
-          '--no-master'
-        ],
-        {
-          timeout: 60 * 60 * 1000,
-          maxBuffer: 20 * 1024 * 1024,
-          env: { ...process.env, HF_HOME: '/Users/arman/finanzneo-tts/hf' }
-        }
-      );
+      await new Promise((resolve, reject) => {
+        const proc = spawn(
+          localVenvPython,
+          [
+            sprecherPy,
+            '--script',
+            normalizedTxtPath,
+            '--out',
+            tempRawUnstretchedWav,
+            '--voice',
+            config.voice,
+            '--ref-audio',
+            refAudioPath,
+            '--ref-text',
+            config.refText,
+            '--temperature',
+            String(config.temperature ?? 0.7),
+            '--max-pause',
+            String(config.preStretchMaxPauseSeconds ?? 0.285),
+            '--no-master'
+          ],
+          {
+            stdio: 'inherit',
+            env: { ...process.env, HF_HOME: '/Users/arman/finanzneo-tts/hf', HF_HUB_OFFLINE: '1' }
+          }
+        );
+        proc.on('close', (code) => {
+          if (code === 0) resolve();
+          else reject(new Error(`sprecher.py ist mit Exit-Code ${code} fehlgeschlagen.`));
+        });
+        proc.on('error', reject);
+      });
     } else {
       const bridgeScript = resolveRepoPath('scripts', 'qwen3_tts_bridge.py');
       const bridgePayload = {

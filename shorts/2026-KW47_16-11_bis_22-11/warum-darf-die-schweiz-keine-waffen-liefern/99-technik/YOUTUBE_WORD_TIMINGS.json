@@ -1,0 +1,858 @@
+{
+  "schemaVersion": 2,
+  "createdAt": "2026-11-21T17:40:26.846Z",
+  "source": "whisper-word-timestamps-v1",
+  "model": "small",
+  "language": "de",
+  "endSilencePolicy": {
+    "maxTrailingSilenceSeconds": 0.35,
+    "preserveAfterLastWordSeconds": 0.2,
+    "userOriginalsModified": false
+  },
+  "masterAudioFile": "99-technik/YOUTUBE_AUDIO_MASTER.wav",
+  "masterAudioFingerprintSha256": "f9b7011549277a2d53cfa69e4f09407291f415da455123662850a88aa17dcae1",
+  "totalDurationSeconds": 56.343,
+  "parts": [
+    {
+      "audioFile": "99-technik/YOUTUBE_AUDIO_OPTIMIZED.wav",
+      "audioFingerprintSha256": "116bcf3ebb8e27180e5ddd8cf4f4f0e8af43cd49c07fc663e6e1df61faf6810e",
+      "model": "small",
+      "durationSeconds": 56.343,
+      "sourceDurationSeconds": 56.343,
+      "effectiveDurationSeconds": 56.343,
+      "lastSpokenWordEndSeconds": 56.32,
+      "trailingSilenceSeconds": 0.023,
+      "trailingSilenceTrimmedSeconds": 0,
+      "trailingSilenceTrimmed": false,
+      "absoluteOffsetSeconds": 0,
+      "wordCount": 165,
+      "words": [
+        {
+          "word": "Die",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "word": "Schweiz",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "word": "baut",
+          "start": 0.24,
+          "end": 0.58
+        },
+        {
+          "word": "einige",
+          "start": 0.58,
+          "end": 0.96
+        },
+        {
+          "word": "der",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "word": "modernsten",
+          "start": 1.2,
+          "end": 1.76
+        },
+        {
+          "word": "Flugabwehrkanonen",
+          "start": 1.76,
+          "end": 2.58
+        },
+        {
+          "word": "und",
+          "start": 2.58,
+          "end": 2.82
+        },
+        {
+          "word": "Panzer",
+          "start": 2.82,
+          "end": 3.18
+        },
+        {
+          "word": "der",
+          "start": 3.18,
+          "end": 3.3
+        },
+        {
+          "word": "Welt.",
+          "start": 3.3,
+          "end": 3.52
+        },
+        {
+          "word": "Trotzdem",
+          "start": 3.74,
+          "end": 4.18
+        },
+        {
+          "word": "darf",
+          "start": 4.18,
+          "end": 4.4
+        },
+        {
+          "word": "sie",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "word": "im",
+          "start": 4.56,
+          "end": 4.7
+        },
+        {
+          "word": "Krieg",
+          "start": 4.7,
+          "end": 4.94
+        },
+        {
+          "word": "keine",
+          "start": 4.94,
+          "end": 5.2
+        },
+        {
+          "word": "einzige",
+          "start": 5.2,
+          "end": 5.6
+        },
+        {
+          "word": "Patrone",
+          "start": 5.6,
+          "end": 6.06
+        },
+        {
+          "word": "an",
+          "start": 6.06,
+          "end": 6.2
+        },
+        {
+          "word": "Partner",
+          "start": 6.2,
+          "end": 6.44
+        },
+        {
+          "word": "liefern.",
+          "start": 6.44,
+          "end": 6.8
+        },
+        {
+          "word": "Aber",
+          "start": 7.04,
+          "end": 7.18
+        },
+        {
+          "word": "warum",
+          "start": 7.18,
+          "end": 7.44
+        },
+        {
+          "word": "eigentlich?",
+          "start": 7.44,
+          "end": 7.74
+        },
+        {
+          "word": "Der",
+          "start": 8.06,
+          "end": 8.18
+        },
+        {
+          "word": "Grund",
+          "start": 8.18,
+          "end": 8.38
+        },
+        {
+          "word": "ist",
+          "start": 8.38,
+          "end": 8.74
+        },
+        {
+          "word": "die",
+          "start": 8.74,
+          "end": 8.86
+        },
+        {
+          "word": "berühmte",
+          "start": 8.86,
+          "end": 9.26
+        },
+        {
+          "word": "Schweizer",
+          "start": 9.26,
+          "end": 9.6
+        },
+        {
+          "word": "Neutralität.",
+          "start": 9.6,
+          "end": 10.16
+        },
+        {
+          "word": "Bereits",
+          "start": 10.4,
+          "end": 10.66
+        },
+        {
+          "word": "im",
+          "start": 10.66,
+          "end": 10.76
+        },
+        {
+          "word": "Jahr",
+          "start": 10.76,
+          "end": 10.86
+        },
+        {
+          "word": "1815",
+          "start": 10.86,
+          "end": 11.72
+        },
+        {
+          "word": "garantierten",
+          "start": 11.72,
+          "end": 12.46
+        },
+        {
+          "word": "die",
+          "start": 12.46,
+          "end": 12.58
+        },
+        {
+          "word": "europäischen",
+          "start": 12.58,
+          "end": 13
+        },
+        {
+          "word": "Großmächter",
+          "start": 13,
+          "end": 13.5
+        },
+        {
+          "word": "auf",
+          "start": 13.5,
+          "end": 13.58
+        },
+        {
+          "word": "dem",
+          "start": 13.58,
+          "end": 13.7
+        },
+        {
+          "word": "Wiener",
+          "start": 13.7,
+          "end": 13.94
+        },
+        {
+          "word": "Kongress,",
+          "start": 13.94,
+          "end": 14.24
+        },
+        {
+          "word": "dass",
+          "start": 14.58,
+          "end": 14.66
+        },
+        {
+          "word": "die",
+          "start": 14.66,
+          "end": 14.8
+        },
+        {
+          "word": "Schweiz",
+          "start": 14.8,
+          "end": 15.02
+        },
+        {
+          "word": "sich",
+          "start": 15.02,
+          "end": 15.26
+        },
+        {
+          "word": "niemals",
+          "start": 15.26,
+          "end": 15.76
+        },
+        {
+          "word": "an",
+          "start": 15.76,
+          "end": 15.86
+        },
+        {
+          "word": "fremden",
+          "start": 15.86,
+          "end": 16.14
+        },
+        {
+          "word": "Kriegen",
+          "start": 16.14,
+          "end": 16.38
+        },
+        {
+          "word": "beteiligt.",
+          "start": 16.38,
+          "end": 16.8
+        },
+        {
+          "word": "Völkerrechtlich",
+          "start": 17.2,
+          "end": 17.72
+        },
+        {
+          "word": "festgeschrieben",
+          "start": 17.72,
+          "end": 18.28
+        },
+        {
+          "word": "ist",
+          "start": 18.28,
+          "end": 18.5
+        },
+        {
+          "word": "das",
+          "start": 18.5,
+          "end": 18.62
+        },
+        {
+          "word": "im",
+          "start": 18.62,
+          "end": 18.8
+        },
+        {
+          "word": "Hager",
+          "start": 18.8,
+          "end": 19.1
+        },
+        {
+          "word": "Abkommen",
+          "start": 19.1,
+          "end": 19.48
+        },
+        {
+          "word": "von",
+          "start": 19.48,
+          "end": 19.72
+        },
+        {
+          "word": "1907.",
+          "start": 19.72,
+          "end": 20.42
+        },
+        {
+          "word": "Ein",
+          "start": 20.74,
+          "end": 20.88
+        },
+        {
+          "word": "neutraler",
+          "start": 20.88,
+          "end": 21.46
+        },
+        {
+          "word": "Staat",
+          "start": 21.46,
+          "end": 21.78
+        },
+        {
+          "word": "darf",
+          "start": 21.78,
+          "end": 22.08
+        },
+        {
+          "word": "im",
+          "start": 22.08,
+          "end": 22.22
+        },
+        {
+          "word": "Krieg",
+          "start": 22.22,
+          "end": 22.64
+        },
+        {
+          "word": "keine",
+          "start": 22.64,
+          "end": 22.9
+        },
+        {
+          "word": "Kriegspartei",
+          "start": 22.9,
+          "end": 23.54
+        },
+        {
+          "word": "militärisch",
+          "start": 23.54,
+          "end": 24.08
+        },
+        {
+          "word": "bevorzugen.",
+          "start": 24.08,
+          "end": 24.56
+        },
+        {
+          "word": "Zusätzlich",
+          "start": 24.82,
+          "end": 25.28
+        },
+        {
+          "word": "hat",
+          "start": 25.28,
+          "end": 25.44
+        },
+        {
+          "word": "die",
+          "start": 25.44,
+          "end": 25.54
+        },
+        {
+          "word": "Schweiz",
+          "start": 25.54,
+          "end": 25.78
+        },
+        {
+          "word": "ein",
+          "start": 25.78,
+          "end": 25.96
+        },
+        {
+          "word": "extrem",
+          "start": 25.96,
+          "end": 26.26
+        },
+        {
+          "word": "strenges",
+          "start": 26.26,
+          "end": 26.76
+        },
+        {
+          "word": "Gesetz",
+          "start": 26.76,
+          "end": 27.02
+        },
+        {
+          "word": "erlassen,",
+          "start": 27.02,
+          "end": 27.34
+        },
+        {
+          "word": "das",
+          "start": 27.66,
+          "end": 27.76
+        },
+        {
+          "word": "Kriegsmaterialgesetz.",
+          "start": 27.76,
+          "end": 28.58
+        },
+        {
+          "word": "Wer",
+          "start": 28.58,
+          "end": 29.08
+        },
+        {
+          "word": "Waffen",
+          "start": 29.08,
+          "end": 29.36
+        },
+        {
+          "word": "aus",
+          "start": 29.36,
+          "end": 29.52
+        },
+        {
+          "word": "der",
+          "start": 29.52,
+          "end": 29.66
+        },
+        {
+          "word": "Schweiz",
+          "start": 29.66,
+          "end": 29.86
+        },
+        {
+          "word": "kauft,",
+          "start": 29.86,
+          "end": 30.18
+        },
+        {
+          "word": "muss",
+          "start": 30.42,
+          "end": 30.52
+        },
+        {
+          "word": "eine",
+          "start": 30.52,
+          "end": 30.72
+        },
+        {
+          "word": "sogenannte",
+          "start": 30.72,
+          "end": 31.18
+        },
+        {
+          "word": "nicht",
+          "start": 31.18,
+          "end": 31.38
+        },
+        {
+          "word": "-wieder",
+          "start": 31.38,
+          "end": 31.66
+        },
+        {
+          "word": "-Ausfuhrerklärung",
+          "start": 31.66,
+          "end": 32.5
+        },
+        {
+          "word": "unterschreiben.",
+          "start": 32.5,
+          "end": 32.96
+        },
+        {
+          "word": "Das",
+          "start": 33.2,
+          "end": 33.3
+        },
+        {
+          "word": "bedeutet,",
+          "start": 33.3,
+          "end": 33.7
+        },
+        {
+          "word": "weder",
+          "start": 34.06,
+          "end": 34.32
+        },
+        {
+          "word": "Deutschland",
+          "start": 34.32,
+          "end": 34.6
+        },
+        {
+          "word": "noch",
+          "start": 34.6,
+          "end": 35.06
+        },
+        {
+          "word": "andere",
+          "start": 35.06,
+          "end": 35.36
+        },
+        {
+          "word": "europäische",
+          "start": 35.36,
+          "end": 35.9
+        },
+        {
+          "word": "Partner",
+          "start": 35.9,
+          "end": 36.2
+        },
+        {
+          "word": "dürfen",
+          "start": 36.2,
+          "end": 36.72
+        },
+        {
+          "word": "Schweizer",
+          "start": 36.72,
+          "end": 37.1
+        },
+        {
+          "word": "Munition",
+          "start": 37.1,
+          "end": 37.48
+        },
+        {
+          "word": "an",
+          "start": 37.48,
+          "end": 37.72
+        },
+        {
+          "word": "angegriffene",
+          "start": 37.72,
+          "end": 38.26
+        },
+        {
+          "word": "Staaten",
+          "start": 38.26,
+          "end": 38.54
+        },
+        {
+          "word": "weitergeben,",
+          "start": 38.54,
+          "end": 39.02
+        },
+        {
+          "word": "selbst",
+          "start": 39.32,
+          "end": 39.54
+        },
+        {
+          "word": "wenn",
+          "start": 39.54,
+          "end": 39.78
+        },
+        {
+          "word": "es",
+          "start": 39.78,
+          "end": 39.9
+        },
+        {
+          "word": "um",
+          "start": 39.9,
+          "end": 40.02
+        },
+        {
+          "word": "reine",
+          "start": 40.02,
+          "end": 40.28
+        },
+        {
+          "word": "Selbstverteidigung",
+          "start": 40.28,
+          "end": 40.94
+        },
+        {
+          "word": "geht.",
+          "start": 40.94,
+          "end": 41.16
+        },
+        {
+          "word": "Für",
+          "start": 41.34,
+          "end": 41.42
+        },
+        {
+          "word": "die",
+          "start": 41.42,
+          "end": 41.52
+        },
+        {
+          "word": "Schweizer",
+          "start": 41.52,
+          "end": 41.84
+        },
+        {
+          "word": "Rüstungsindustrie",
+          "start": 41.84,
+          "end": 42.58
+        },
+        {
+          "word": "ist",
+          "start": 42.58,
+          "end": 42.82
+        },
+        {
+          "word": "das",
+          "start": 42.82,
+          "end": 42.98
+        },
+        {
+          "word": "ein",
+          "start": 42.98,
+          "end": 43.16
+        },
+        {
+          "word": "gewaltiges",
+          "start": 43.16,
+          "end": 43.84
+        },
+        {
+          "word": "Paradoxon.",
+          "start": 43.84,
+          "end": 44.56
+        },
+        {
+          "word": "Denn",
+          "start": 44.8,
+          "end": 45
+        },
+        {
+          "word": "wenn",
+          "start": 45,
+          "end": 45.12
+        },
+        {
+          "word": "Kunden",
+          "start": 45.12,
+          "end": 45.48
+        },
+        {
+          "word": "ihre",
+          "start": 45.48,
+          "end": 45.72
+        },
+        {
+          "word": "gekauften",
+          "start": 45.72,
+          "end": 46.14
+        },
+        {
+          "word": "Waffen",
+          "start": 46.14,
+          "end": 46.4
+        },
+        {
+          "word": "im",
+          "start": 46.4,
+          "end": 46.56
+        },
+        {
+          "word": "Ernstfall",
+          "start": 46.56,
+          "end": 46.94
+        },
+        {
+          "word": "nicht",
+          "start": 46.94,
+          "end": 47.04
+        },
+        {
+          "word": "weitergeben",
+          "start": 47.04,
+          "end": 47.52
+        },
+        {
+          "word": "dürfen,",
+          "start": 47.52,
+          "end": 47.8
+        },
+        {
+          "word": "bestellen",
+          "start": 48.1,
+          "end": 48.4
+        },
+        {
+          "word": "sie",
+          "start": 48.4,
+          "end": 48.52
+        },
+        {
+          "word": "ihre",
+          "start": 48.52,
+          "end": 48.7
+        },
+        {
+          "word": "Rüstungsgüter",
+          "start": 48.7,
+          "end": 49.36
+        },
+        {
+          "word": "in",
+          "start": 49.36,
+          "end": 49.46
+        },
+        {
+          "word": "Zukunft",
+          "start": 49.46,
+          "end": 49.76
+        },
+        {
+          "word": "lieber",
+          "start": 49.76,
+          "end": 50.18
+        },
+        {
+          "word": "in",
+          "start": 50.18,
+          "end": 50.34
+        },
+        {
+          "word": "anderen",
+          "start": 50.34,
+          "end": 50.6
+        },
+        {
+          "word": "Länder.",
+          "start": 50.6,
+          "end": 50.88
+        },
+        {
+          "word": "Ware",
+          "start": 51.06,
+          "end": 51.32
+        },
+        {
+          "word": "Neutralität",
+          "start": 51.32,
+          "end": 51.94
+        },
+        {
+          "word": "hat",
+          "start": 51.94,
+          "end": 52.14
+        },
+        {
+          "word": "eben",
+          "start": 52.14,
+          "end": 52.42
+        },
+        {
+          "word": "ihren",
+          "start": 52.42,
+          "end": 52.64
+        },
+        {
+          "word": "Preis.",
+          "start": 52.64,
+          "end": 52.96
+        },
+        {
+          "word": "Wer",
+          "start": 53.36,
+          "end": 53.44
+        },
+        {
+          "word": "neutral",
+          "start": 53.44,
+          "end": 53.8
+        },
+        {
+          "word": "bleiben",
+          "start": 53.8,
+          "end": 54.1
+        },
+        {
+          "word": "will,",
+          "start": 54.1,
+          "end": 54.42
+        },
+        {
+          "word": "darf",
+          "start": 54.62,
+          "end": 54.78
+        },
+        {
+          "word": "auch",
+          "start": 54.78,
+          "end": 55.02
+        },
+        {
+          "word": "im",
+          "start": 55.02,
+          "end": 55.16
+        },
+        {
+          "word": "Notfall",
+          "start": 55.16,
+          "end": 55.52
+        },
+        {
+          "word": "keine",
+          "start": 55.52,
+          "end": 55.74
+        },
+        {
+          "word": "Ausnahme",
+          "start": 55.74,
+          "end": 56.18
+        },
+        {
+          "word": "machen.",
+          "start": 56.18,
+          "end": 56.32
+        }
+      ]
+    }
+  ]
+}

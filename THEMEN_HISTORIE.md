@@ -40,6 +40,7 @@ Für **neue Reels** und **YouTube-Langvideos** gilt ab 13.10.2026: Politik steht
 - Montag, 07.09.2026: Warum werden Finger im Wasser runzlig?
 - Dienstag, 08.09.2026: Warum ist Gähnen ansteckend?
 - Mittwoch, 09.09.2026: Was ist Föderalismus?
+- KW47 (16.11.–22.11.2026): Warum darf die Schweiz keine Waffen liefern? — Themen-Editor FREI, neues 9:16 Short in Produktion
 
 ### YouTube
 
@@ -57,6 +58,10 @@ Für **neue Reels** und **YouTube-Langvideos** gilt ab 13.10.2026: Politik steht
 - KW41 (05.10.–11.10.2026): Suezkanal: Wie ein Schiff den Welthandel ausbremste — neue reguläre 6–7-Minuten-Produktion, 67 Bilder, Script Quality V1
 
 - KW42 (12.10.–18.10.2026): Straße von Hormus: Warum die Meerenge die Welt unter Druck setzt — neues Politik-/Geografie-Langvideo, Phase 1, 64 Bilder, Quellenstand 12.10.2026
+
+- KW43 (19.10.–25.10.2026): UN-Veto: Wie ein Land einen Beschluss stoppen kann — Politik/Institutionen-Langvideo, Phase 1, 60 Bilder, Quellenstand 21.10.2026
+
+- KW45 (02.11.–08.11.2026): Was bedeutet Souveränität? Wann ein Staat wirklich frei ist — Politik/Völkerrecht-Langvideo, Phase 1 mit vollautomatischer Stimmerstellung (stickman-user-clone)
 
 ## Duplicate-Regel
 

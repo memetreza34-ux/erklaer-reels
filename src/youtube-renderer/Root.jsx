@@ -14,8 +14,8 @@ export function RemotionRoot() {
       defaultProps={{ plan: { durationSeconds: 10, audioFile: '', images: [] } }}
       calculateMetadata={({ props }) => ({
         durationInFrames: Math.max(1, Math.ceil(Number(props.plan?.durationSeconds ?? 10) * 30)),
-        width: 1920,
-        height: 1080,
+        width: Number(props.plan?.width) || 1920,
+        height: Number(props.plan?.height) || 1080,
         fps: 30
       })}
     />

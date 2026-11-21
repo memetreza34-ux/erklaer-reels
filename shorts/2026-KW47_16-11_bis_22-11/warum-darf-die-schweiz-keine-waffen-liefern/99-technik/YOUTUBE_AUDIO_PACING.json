@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "createdAt": "2026-11-21T17:38:48.204Z",
+  "passed": true,
+  "sourceFile": "02-audio/voiceover-final.wav",
+  "sourceFingerprintSha256": "ca2ced56373b2ee411b8bbf8b983a51da287db7469c9a08391c0b4a633282265",
+  "optimizedFile": "99-technik/YOUTUBE_AUDIO_OPTIMIZED.wav",
+  "optimizedFingerprintSha256": "116bcf3ebb8e27180e5ddd8cf4f4f0e8af43cd49c07fc663e6e1df61faf6810e",
+  "beforeSeconds": 62.573,
+  "afterSeconds": 56.343,
+  "removedSeconds": 6.23,
+  "playbackRate": 1.1,
+  "pitchPreserved": true,
+  "longPauseRemoval": {
+    "enabled": true,
+    "thresholdDb": -35,
+    "minimumLongPauseSeconds": 0.24,
+    "retainedPauseSeconds": 0.05
+  },
+  "trailingSilenceRemoval": true,
+  "loudness": {
+    "targetLufs": -16,
+    "truePeakDbtp": -1.5,
+    "normalized": true,
+    "measured": true,
+    "integratedLufs": -16.65,
+    "measuredTruePeakDbtp": -4.48,
+    "toleranceLu": 1,
+    "truePeakToleranceDb": 0.2
+  },
+  "loudnessMeasurement": {
+    "measured": true,
+    "integratedLufs": -16.65,
+    "truePeakDbtp": -4.48,
+    "targetLufs": -16,
+    "targetTruePeakDbtp": -1.5,
+    "toleranceLu": 1,
+    "truePeakToleranceDb": 0.2,
+    "passed": true
+  },
+  "outputSampleRateHz": 48000,
+  "filter": "silenceremove=start_periods=1:start_duration=0.12:start_threshold=-38dB:start_silence=0.02:stop_periods=-1:stop_duration=0.24:stop_threshold=-35dB:stop_silence=0.05:detection=rms,atempo=1.1,areverse,silenceremove=start_periods=1:start_duration=0.10:start_threshold=-35dB:start_silence=0.05:detection=rms,areverse,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000",
+  "userOriginalModified": false,
+  "timingRule": "Whisper muss nach dieser Optimierung und bestandener Lautheitsmessung auf dem optimierten Audio messen."
+}

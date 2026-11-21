@@ -1,0 +1,19 @@
+{
+  "createdAt": "2026-11-21T17:53:47.358Z",
+  "passed": false,
+  "summary": {
+    "passedChecks": 0,
+    "failedChecks": 1,
+    "warnings": 0,
+    "totalChecks": 1
+  },
+  "metadata": {},
+  "checks": [
+    {
+      "id": "reel-json",
+      "passed": false,
+      "level": "error",
+      "message": "reel.json fehlt."
+    }
+  ]
+}
