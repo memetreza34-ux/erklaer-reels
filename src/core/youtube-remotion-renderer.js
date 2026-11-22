@@ -49,8 +49,74 @@ async function loadOptionalRenderPlan(techDir) {
   return readJson(renderPlanPath);
 }
 
+const AUTO_SFX_ROTATION = ['soft-whoosh', 'pop', 'swoosh-reveal', 'click', 'soft-impact', 'paper'];
+
+function buildAutoSoundEffects(images) {
+  if (!Array.isArray(images) || images.length <= 1) return [];
+  return images.slice(1).map((img, idx) => ({
+    imageNumber: img.imageNumber,
+    type: AUTO_SFX_ROTATION[idx % AUTO_SFX_ROTATION.length],
+    offsetSeconds: -0.04,
+    volume: idx % 3 === 0 ? 0.18 : 0.14
+  }));
+}
+
+function buildCaptionCues(wordTimings) {
+  const words = (wordTimings?.parts ?? []).flatMap((part) => part.words ?? []);
+  if (!words.length) return [];
+
+  const cues = [];
+  let bucket = [];
+  let charCount = 0;
+
+  const flush = () => {
+    if (!bucket.length) return;
+    const first = bucket[0];
+    const last = bucket[bucket.length - 1];
+    const startSeconds = Number(first.start ?? 0);
+    const endSeconds = Math.max(startSeconds + 0.12, Number(last.end ?? startSeconds + 0.25));
+    cues.push({
+      startSeconds: round(startSeconds),
+      endSeconds: round(endSeconds),
+      words: bucket.map((w) => ({
+        word: String(w.word ?? '').trim(),
+        startSeconds: round(Number(w.start ?? startSeconds)),
+        endSeconds: round(Math.max(Number(w.start ?? startSeconds) + 0.05, Number(w.end ?? endSeconds)))
+      }))
+    });
+    bucket = [];
+    charCount = 0;
+  };
+
+  for (const raw of words) {
+    const text = String(raw.word ?? '').trim();
+    if (!text) continue;
+    const nextChars = charCount + (bucket.length ? 1 : 0) + text.length;
+    if (bucket.length >= 3 || (bucket.length >= 1 && nextChars > 22)) {
+      flush();
+    }
+    bucket.push(raw);
+    charCount += (bucket.length > 1 ? 1 : 0) + text.length;
+    if (/[.!?:]$/.test(text)) {
+      flush();
+    }
+  }
+  flush();
+
+  // Ensure smooth contiguous display without micro-flicker between adjacent words
+  for (let i = 0; i < cues.length - 1; i++) {
+    const gap = cues[i + 1].startSeconds - cues[i].endSeconds;
+    if (gap > 0 && gap <= 0.18) {
+      cues[i].endSeconds = cues[i + 1].startSeconds;
+    }
+  }
+  return cues;
+}
+
 async function prepareSounds(projectDir, renderPlan, images) {
-  const requested = Array.isArray(renderPlan.soundEffects) ? renderPlan.soundEffects : [];
+  const requested = Array.isArray(renderPlan.soundEffects) && renderPlan.soundEffects.length > 0
+    ? renderPlan.soundEffects
+    : buildAutoSoundEffects(images);
   if (!requested.length) return [];
 
   const library = await loadSoundLibrary();
@@ -122,8 +188,37 @@ export async function buildYoutubeRenderPlan(projectDirectory) {
   const isShort = meta?.format === 'shorts-9x16' || meta?.aspectRatio === '9:16' || (meta?.resolution?.height > meta?.resolution?.width);
   const width = meta?.resolution?.width ?? (isShort ? 1080 : 1920);
   const height = meta?.resolution?.height ?? (isShort ? 1920 : 1080);
+
+  if (isShort) {
+    for (const img of images) {
+      if (!overrideByNumber.has(img.imageNumber)) {
+        const span = Math.max(0.03, (img.motion.scaleTo ?? 1.04) - (img.motion.scaleFrom ?? 1.015));
+        img.motion = {
+          ...img.motion,
+          scaleFrom: round(img.motion.scaleFrom ?? 1.015),
+          scaleTo: round((img.motion.scaleFrom ?? 1.015) + span * 1.45),
+          xFrom: round((img.motion.xFrom ?? 0) * 1.4),
+          xTo: round((img.motion.xTo ?? 0) * 1.4),
+          yFrom: round((img.motion.yFrom ?? 0) * 1.4),
+          yTo: round((img.motion.yTo ?? 0) * 1.4)
+        };
+      }
+    }
+  }
+
+  let captionCues = [];
+  const enableSubtitles = renderPlan.subtitles !== undefined ? Boolean(renderPlan.subtitles) : isShort;
+  if (enableSubtitles) {
+    const timingsPath = path.join(techDir, 'YOUTUBE_WORD_TIMINGS.json');
+    if (await exists(timingsPath)) {
+      const timings = await readJson(timingsPath);
+      captionCues = buildCaptionCues(timings);
+    }
+  }
+
   return {
     version: 2,
+    isShort,
     width,
     height,
     fps: 30,
@@ -132,7 +227,8 @@ export async function buildYoutubeRenderPlan(projectDirectory) {
     motionPolicy: renderPlan.motionPolicy ?? 'complexity-v1',
     backgroundMusic: false,
     images,
-    sounds
+    sounds,
+    captionCues
   };
 }
 

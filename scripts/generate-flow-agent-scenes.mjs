@@ -28,7 +28,7 @@ export async function generateScenesWithAgent({ projectDir, scenes, aspectRatio 
     project: 'agent-scenes',
     scenes: scenes.map(s => (typeof s === 'string' ? s : s.prompt)),
     aspect_ratio: aspectRatio,
-    download_quality: 'original',
+    download_quality: 'upscaled',
     references
   });
 
