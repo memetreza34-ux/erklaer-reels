@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 2,
+  "createdAt": "2026-11-22T05:12:17.755Z",
+  "source": "whisper-word-timestamps-v1",
+  "model": "small",
+  "language": "de",
+  "endSilencePolicy": {
+    "maxTrailingSilenceSeconds": 0.35,
+    "preserveAfterLastWordSeconds": 0.2,
+    "userOriginalsModified": false
+  },
+  "masterAudioFile": "99-technik/YOUTUBE_AUDIO_MASTER.wav",
+  "masterAudioFingerprintSha256": "3ccb1d5527bba218b6fa0c9714dc60433f2401439ed8261403030959ea9e935c",
+  "totalDurationSeconds": 48.769,
+  "parts": [
+    {
+      "audioFile": "02-audio/voiceover-final.wav",
+      "audioFingerprintSha256": "527a88cce56eddcd057a3f5f9ec68c043375c01f01629d5ed57435afa9e916c6",
+      "model": "small",
+      "durationSeconds": 48.769,
+      "sourceDurationSeconds": 48.769,
+      "effectiveDurationSeconds": 48.769,
+      "lastSpokenWordEndSeconds": 48.46,
+      "trailingSilenceSeconds": 0.309,
+      "trailingSilenceTrimmedSeconds": 0,
+      "trailingSilenceTrimmed": false,
+      "absoluteOffsetSeconds": 0,
+      "wordCount": 130,
+      "words": [
+        {
+          "word": "Die",
+          "start": 0,
+          "end": 0.26
+        },
+        {
+          "word": "Antarktis",
+          "start": 0.26,
+          "end": 0.88
+        },
+        {
+          "word": "ist",
+          "start": 0.88,
+          "end": 1.06
+        },
+        {
+          "word": "größer",
+          "start": 1.06,
+          "end": 1.58
+        },
+        {
+          "word": "als",
+          "start": 1.58,
+          "end": 1.72
+        },
+        {
+          "word": "ganz",
+          "start": 1.72,
+          "end": 1.9
+        },
+        {
+          "word": "Europa",
+          "start": 1.9,
+          "end": 2.32
+        },
+        {
+          "word": "und",
+          "start": 2.32,
+          "end": 2.76
+        },
+        {
+          "word": "steckt",
+          "start": 2.76,
+          "end": 3.02
+        },
+        {
+          "word": "voller",
+          "start": 3.02,
+          "end": 3.36
+        },
+        {
+          "word": "Öl,",
+          "start": 3.36,
+          "end": 3.78
+        },
+        {
+          "word": "Gas",
+          "start": 3.88,
+          "end": 4.06
+        },
+        {
+          "word": "und",
+          "start": 4.06,
+          "end": 4.38
+        },
+        {
+          "word": "Trinkwasser.",
+          "start": 4.38,
+          "end": 4.86
+        },
+        {
+          "word": "Trotzdem",
+          "start": 5.2,
+          "end": 5.56
+        },
+        {
+          "word": "gehört",
+          "start": 5.56,
+          "end": 5.82
+        },
+        {
+          "word": "dieser",
+          "start": 5.82,
+          "end": 6.02
+        },
+        {
+          "word": "ganze",
+          "start": 6.02,
+          "end": 6.3
+        },
+        {
+          "word": "Kontinent",
+          "start": 6.3,
+          "end": 6.76
+        },
+        {
+          "word": "keinem",
+          "start": 6.76,
+          "end": 7.22
+        },
+        {
+          "word": "einzigen",
+          "start": 7.22,
+          "end": 7.6
+        },
+        {
+          "word": "Land.",
+          "start": 7.6,
+          "end": 7.84
+        },
+        {
+          "word": "Aber",
+          "start": 8.08,
+          "end": 8.24
+        },
+        {
+          "word": "warum",
+          "start": 8.24,
+          "end": 8.58
+        },
+        {
+          "word": "eigentlich?",
+          "start": 8.58,
+          "end": 8.9
+        },
+        {
+          "word": "Schon",
+          "start": 9.3,
+          "end": 9.44
+        },
+        {
+          "word": "Anfang",
+          "start": 9.44,
+          "end": 9.82
+        },
+        {
+          "word": "des",
+          "start": 9.82,
+          "end": 10.02
+        },
+        {
+          "word": "20.",
+          "start": 10.02,
+          "end": 10.28
+        },
+        {
+          "word": "Jahrhunderts",
+          "start": 10.52,
+          "end": 11.02
+        },
+        {
+          "word": "steckten",
+          "start": 11.02,
+          "end": 11.4
+        },
+        {
+          "word": "sieben",
+          "start": 11.4,
+          "end": 11.72
+        },
+        {
+          "word": "Länder",
+          "start": 11.72,
+          "end": 11.94
+        },
+        {
+          "word": "ihre",
+          "start": 11.94,
+          "end": 12.22
+        },
+        {
+          "word": "Flaggen",
+          "start": 12.22,
+          "end": 12.54
+        },
+        {
+          "word": "ins",
+          "start": 12.54,
+          "end": 12.68
+        },
+        {
+          "word": "Eis,",
+          "start": 12.68,
+          "end": 12.9
+        },
+        {
+          "word": "darunter",
+          "start": 13.34,
+          "end": 13.56
+        },
+        {
+          "word": "Großbritannien,",
+          "start": 13.56,
+          "end": 14.3
+        },
+        {
+          "word": "Norwegen,",
+          "start": 14.46,
+          "end": 14.76
+        },
+        {
+          "word": "Chile",
+          "start": 14.98,
+          "end": 15.1
+        },
+        {
+          "word": "und",
+          "start": 15.1,
+          "end": 15.36
+        },
+        {
+          "word": "Australien.",
+          "start": 15.36,
+          "end": 15.88
+        },
+        {
+          "word": "Mitten",
+          "start": 16.08,
+          "end": 16.26
+        },
+        {
+          "word": "im",
+          "start": 16.26,
+          "end": 16.42
+        },
+        {
+          "word": "Kalten",
+          "start": 16.42,
+          "end": 16.74
+        },
+        {
+          "word": "Krieg",
+          "start": 16.74,
+          "end": 17.04
+        },
+        {
+          "word": "drohte",
+          "start": 17.04,
+          "end": 17.32
+        },
+        {
+          "word": "deshalb",
+          "start": 17.32,
+          "end": 17.7
+        },
+        {
+          "word": "ein",
+          "start": 17.7,
+          "end": 17.9
+        },
+        {
+          "word": "gefährlicher",
+          "start": 17.9,
+          "end": 18.4
+        },
+        {
+          "word": "Wettlauf",
+          "start": 18.4,
+          "end": 18.82
+        },
+        {
+          "word": "um",
+          "start": 18.82,
+          "end": 19.02
+        },
+        {
+          "word": "den",
+          "start": 19.02,
+          "end": 19.14
+        },
+        {
+          "word": "Südpol,",
+          "start": 19.14,
+          "end": 19.58
+        },
+        {
+          "word": "inklusive",
+          "start": 19.92,
+          "end": 20.38
+        },
+        {
+          "word": "geheimer",
+          "start": 20.38,
+          "end": 20.76
+        },
+        {
+          "word": "Militärbasen.",
+          "start": 20.76,
+          "end": 21.58
+        },
+        {
+          "word": "Doch",
+          "start": 21.7,
+          "end": 21.88
+        },
+        {
+          "word": "1959",
+          "start": 21.88,
+          "end": 22.5
+        },
+        {
+          "word": "passierte",
+          "start": 22.5,
+          "end": 23.3
+        },
+        {
+          "word": "ein",
+          "start": 23.3,
+          "end": 23.54
+        },
+        {
+          "word": "historisches",
+          "start": 23.54,
+          "end": 24.14
+        },
+        {
+          "word": "Wunder.",
+          "start": 24.14,
+          "end": 24.48
+        },
+        {
+          "word": "Zwölf",
+          "start": 24.84,
+          "end": 25.22
+        },
+        {
+          "word": "Staaten",
+          "start": 25.22,
+          "end": 25.6
+        },
+        {
+          "word": "unterschrieben",
+          "start": 25.6,
+          "end": 26.16
+        },
+        {
+          "word": "den",
+          "start": 26.16,
+          "end": 26.28
+        },
+        {
+          "word": "Antarktis",
+          "start": 26.28,
+          "end": 26.96
+        },
+        {
+          "word": "-Vertrag.",
+          "start": 26.96,
+          "end": 27.3
+        },
+        {
+          "word": "Seitdem",
+          "start": 27.3,
+          "end": 28
+        },
+        {
+          "word": "sind",
+          "start": 28,
+          "end": 28.16
+        },
+        {
+          "word": "alle",
+          "start": 28.16,
+          "end": 28.46
+        },
+        {
+          "word": "Gebietsansprüche",
+          "start": 28.46,
+          "end": 29.3
+        },
+        {
+          "word": "komplett",
+          "start": 29.3,
+          "end": 29.62
+        },
+        {
+          "word": "eingefroren.",
+          "start": 29.62,
+          "end": 30.3
+        },
+        {
+          "word": "Militärbasen,",
+          "start": 30.78,
+          "end": 31.3
+        },
+        {
+          "word": "Atomtests",
+          "start": 31.42,
+          "end": 32.02
+        },
+        {
+          "word": "und",
+          "start": 32.02,
+          "end": 32.24
+        },
+        {
+          "word": "Rohstoffabbau",
+          "start": 32.24,
+          "end": 33.08
+        },
+        {
+          "word": "sind",
+          "start": 33.08,
+          "end": 33.28
+        },
+        {
+          "word": "strikt",
+          "start": 33.28,
+          "end": 33.66
+        },
+        {
+          "word": "verboten.",
+          "start": 33.66,
+          "end": 34.1
+        },
+        {
+          "word": "Die",
+          "start": 34.36,
+          "end": 34.48
+        },
+        {
+          "word": "ganze",
+          "start": 34.48,
+          "end": 34.76
+        },
+        {
+          "word": "Antarktis",
+          "start": 34.76,
+          "end": 35.36
+        },
+        {
+          "word": "gehört",
+          "start": 35.36,
+          "end": 35.56
+        },
+        {
+          "word": "rechtlich",
+          "start": 35.56,
+          "end": 35.98
+        },
+        {
+          "word": "niemandem",
+          "start": 35.98,
+          "end": 36.4
+        },
+        {
+          "word": "und",
+          "start": 36.4,
+          "end": 36.6
+        },
+        {
+          "word": "darf",
+          "start": 36.6,
+          "end": 36.78
+        },
+        {
+          "word": "nur",
+          "start": 36.78,
+          "end": 37.02
+        },
+        {
+          "word": "für",
+          "start": 37.02,
+          "end": 37.2
+        },
+        {
+          "word": "friedliche",
+          "start": 37.2,
+          "end": 37.72
+        },
+        {
+          "word": "Forschung",
+          "start": 37.72,
+          "end": 38.12
+        },
+        {
+          "word": "genutzt",
+          "start": 38.12,
+          "end": 38.48
+        },
+        {
+          "word": "werden.",
+          "start": 38.48,
+          "end": 38.64
+        },
+        {
+          "word": "Heute",
+          "start": 38.84,
+          "end": 39.06
+        },
+        {
+          "word": "arbeiten",
+          "start": 39.06,
+          "end": 39.46
+        },
+        {
+          "word": "dort",
+          "start": 39.46,
+          "end": 39.68
+        },
+        {
+          "word": "über",
+          "start": 39.68,
+          "end": 39.9
+        },
+        {
+          "word": "40",
+          "start": 39.9,
+          "end": 40.28
+        },
+        {
+          "word": "Länder",
+          "start": 40.28,
+          "end": 40.58
+        },
+        {
+          "word": "Seite",
+          "start": 40.58,
+          "end": 40.94
+        },
+        {
+          "word": "an",
+          "start": 40.94,
+          "end": 41.14
+        },
+        {
+          "word": "Seite",
+          "start": 41.14,
+          "end": 41.42
+        },
+        {
+          "word": "im",
+          "start": 41.42,
+          "end": 41.64
+        },
+        {
+          "word": "ewigen",
+          "start": 41.64,
+          "end": 42.02
+        },
+        {
+          "word": "Eis.",
+          "start": 42.02,
+          "end": 42.2
+        },
+        {
+          "word": "Aber",
+          "start": 42.6,
+          "end": 42.78
+        },
+        {
+          "word": "ein",
+          "start": 42.78,
+          "end": 42.9
+        },
+        {
+          "word": "Problem",
+          "start": 42.9,
+          "end": 43.16
+        },
+        {
+          "word": "bleibt,",
+          "start": 43.16,
+          "end": 43.42
+        },
+        {
+          "word": "das",
+          "start": 43.72,
+          "end": 43.82
+        },
+        {
+          "word": "Abkommen",
+          "start": 43.82,
+          "end": 44.34
+        },
+        {
+          "word": "schützt",
+          "start": 44.34,
+          "end": 44.74
+        },
+        {
+          "word": "den",
+          "start": 44.74,
+          "end": 44.82
+        },
+        {
+          "word": "Kontinent",
+          "start": 44.82,
+          "end": 45.28
+        },
+        {
+          "word": "nur",
+          "start": 45.28,
+          "end": 45.5
+        },
+        {
+          "word": "so",
+          "start": 45.5,
+          "end": 45.72
+        },
+        {
+          "word": "lange,",
+          "start": 45.72,
+          "end": 46
+        },
+        {
+          "word": "bis",
+          "start": 46.14,
+          "end": 46.38
+        },
+        {
+          "word": "die",
+          "start": 46.38,
+          "end": 46.52
+        },
+        {
+          "word": "Rohstoffe",
+          "start": 46.52,
+          "end": 47.04
+        },
+        {
+          "word": "auf",
+          "start": 47.04,
+          "end": 47.14
+        },
+        {
+          "word": "der",
+          "start": 47.14,
+          "end": 47.28
+        },
+        {
+          "word": "restlichen",
+          "start": 47.28,
+          "end": 47.72
+        },
+        {
+          "word": "Erde",
+          "start": 47.72,
+          "end": 47.98
+        },
+        {
+          "word": "knapp",
+          "start": 47.98,
+          "end": 48.18
+        },
+        {
+          "word": "werden.",
+          "start": 48.18,
+          "end": 48.46
+        }
+      ]
+    }
+  ]
+}

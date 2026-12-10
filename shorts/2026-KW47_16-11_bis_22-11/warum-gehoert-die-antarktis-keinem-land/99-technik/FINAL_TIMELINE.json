@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-11-22T05:12:17.843Z",
+  "source": "measured-youtube-word-timings",
+  "audioMaster": "99-technik/YOUTUBE_AUDIO_MASTER.wav",
+  "alignmentEvidence": "99-technik/YOUTUBE_WORD_TIMINGS.json",
+  "cutLeadSeconds": 0.08,
+  "endHoldSeconds": 1.25,
+  "audioDurationSeconds": 48.769,
+  "images": [
+    {
+      "imageNumber": 1,
+      "startSeconds": 0,
+      "endSeconds": 2.24
+    },
+    {
+      "imageNumber": 2,
+      "startSeconds": 2.24,
+      "endSeconds": 5.12
+    },
+    {
+      "imageNumber": 3,
+      "startSeconds": 5.12,
+      "endSeconds": 9.22
+    },
+    {
+      "imageNumber": 4,
+      "startSeconds": 9.22,
+      "endSeconds": 13.26
+    },
+    {
+      "imageNumber": 5,
+      "startSeconds": 13.26,
+      "endSeconds": 16
+    },
+    {
+      "imageNumber": 6,
+      "startSeconds": 16,
+      "endSeconds": 19.84
+    },
+    {
+      "imageNumber": 7,
+      "startSeconds": 19.84,
+      "endSeconds": 21.62
+    },
+    {
+      "imageNumber": 8,
+      "startSeconds": 21.62,
+      "endSeconds": 24.76
+    },
+    {
+      "imageNumber": 9,
+      "startSeconds": 24.76,
+      "endSeconds": 27.22
+    },
+    {
+      "imageNumber": 10,
+      "startSeconds": 27.22,
+      "endSeconds": 30.7
+    },
+    {
+      "imageNumber": 11,
+      "startSeconds": 30.7,
+      "endSeconds": 31.94
+    },
+    {
+      "imageNumber": 12,
+      "startSeconds": 31.94,
+      "endSeconds": 34.28
+    },
+    {
+      "imageNumber": 13,
+      "startSeconds": 34.28,
+      "endSeconds": 36.32
+    },
+    {
+      "imageNumber": 14,
+      "startSeconds": 36.32,
+      "endSeconds": 38.76
+    },
+    {
+      "imageNumber": 15,
+      "startSeconds": 38.76,
+      "endSeconds": 42.52
+    },
+    {
+      "imageNumber": 16,
+      "startSeconds": 42.52,
+      "endSeconds": 43.64
+    },
+    {
+      "imageNumber": 17,
+      "startSeconds": 43.64,
+      "endSeconds": 46.06
+    },
+    {
+      "imageNumber": 18,
+      "startSeconds": 46.06,
+      "endSeconds": 50.019
+    }
+  ]
+}

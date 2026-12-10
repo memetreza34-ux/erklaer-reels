@@ -40,7 +40,8 @@ Für **neue Reels** und **YouTube-Langvideos** gilt ab 13.10.2026: Politik steht
 - Montag, 07.09.2026: Warum werden Finger im Wasser runzlig?
 - Dienstag, 08.09.2026: Warum ist Gähnen ansteckend?
 - Mittwoch, 09.09.2026: Was ist Föderalismus?
-- KW47 (16.11.–22.11.2026): Warum darf die Schweiz keine Waffen liefern? — Themen-Editor FREI, neues 9:16 Short in Produktion
+- KW47 (16.11.–22.11.2026): Warum darf die Schweiz keine Waffen liefern? — Themen-Editor FREI, neues 9:16 Short fertiggestellt
+- KW47 (16.11.–22.11.2026): Warum gehört die Antarktis keinem Land? — Themen-Editor FREI, neues 9:16 Short fertiggestellt
 
 ### YouTube
 

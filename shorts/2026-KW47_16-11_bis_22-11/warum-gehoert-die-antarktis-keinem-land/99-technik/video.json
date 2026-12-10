@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "warum-gehoert-die-antarktis-keinem-land",
+  "title": "Warum gehört die Antarktis keinem Land?",
+  "format": "shorts-9x16",
+  "aspectRatio": "9:16",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "renderPolicy": {
+    "endHoldSeconds": 1.25
+  },
+  "endHoldPolicy": {
+    "lastImageMustRemainVisibleAfterLastWord": true
+  },
+  "visualWorld": "serious-minimal-countryball-explainer",
+  "audioMaster": "99-technik/YOUTUBE_AUDIO_MASTER.wav",
+  "voiceProfile": "stickman-user-clone"
+}
