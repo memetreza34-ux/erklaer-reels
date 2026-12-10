@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 2,
+  "createdAt": "2026-12-10T09:23:30.816Z",
+  "source": "whisper-word-timestamps-v1",
+  "model": "small",
+  "language": "de",
+  "endSilencePolicy": {
+    "maxTrailingSilenceSeconds": 0.35,
+    "preserveAfterLastWordSeconds": 0.2,
+    "userOriginalsModified": false
+  },
+  "masterAudioFile": "99-technik/YOUTUBE_AUDIO_MASTER.wav",
+  "masterAudioFingerprintSha256": "3c54bd6484a7fd0d6fb3fa7194ee97a8756e0719c68f24010b849ee8e5ad37f8",
+  "totalDurationSeconds": 43.7,
+  "parts": [
+    {
+      "audioFile": "02-audio/voiceover-final.wav",
+      "audioFingerprintSha256": "a4e5b83e952a9ab1d1e8b61319838fc9108d9a69fa3afdb0c882fe9128aa5d2c",
+      "model": "small",
+      "durationSeconds": 43.7,
+      "sourceDurationSeconds": 43.858,
+      "effectiveDurationSeconds": 43.7,
+      "lastSpokenWordEndSeconds": 43.5,
+      "trailingSilenceSeconds": 0.358,
+      "trailingSilenceTrimmedSeconds": 0.158,
+      "trailingSilenceTrimmed": true,
+      "absoluteOffsetSeconds": 0,
+      "wordCount": 127,
+      "words": [
+        {
+          "word": "Der",
+          "start": 0,
+          "end": 0.3
+        },
+        {
+          "word": "Bosporus",
+          "start": 0.3,
+          "end": 0.78
+        },
+        {
+          "word": "ist",
+          "start": 0.78,
+          "end": 0.98
+        },
+        {
+          "word": "cellenweise",
+          "start": 0.98,
+          "end": 1.42
+        },
+        {
+          "word": "nur",
+          "start": 1.42,
+          "end": 1.68
+        },
+        {
+          "word": "700",
+          "start": 1.68,
+          "end": 2.02
+        },
+        {
+          "word": "Meter",
+          "start": 2.02,
+          "end": 2.4
+        },
+        {
+          "word": "breit",
+          "start": 2.4,
+          "end": 2.82
+        },
+        {
+          "word": "und",
+          "start": 2.82,
+          "end": 3.14
+        },
+        {
+          "word": "trotzdem",
+          "start": 3.14,
+          "end": 3.44
+        },
+        {
+          "word": "eines",
+          "start": 3.44,
+          "end": 3.7
+        },
+        {
+          "word": "der",
+          "start": 3.7,
+          "end": 3.9
+        },
+        {
+          "word": "wichtigsten",
+          "start": 3.9,
+          "end": 4.4
+        },
+        {
+          "word": "Nadelöre",
+          "start": 4.4,
+          "end": 4.96
+        },
+        {
+          "word": "der",
+          "start": 4.96,
+          "end": 5.08
+        },
+        {
+          "word": "Welt.",
+          "start": 5.08,
+          "end": 5.3
+        },
+        {
+          "word": "Aber",
+          "start": 5.62,
+          "end": 5.74
+        },
+        {
+          "word": "warum",
+          "start": 5.74,
+          "end": 5.98
+        },
+        {
+          "word": "darf",
+          "start": 5.98,
+          "end": 6.12
+        },
+        {
+          "word": "ausgerechnet",
+          "start": 6.12,
+          "end": 6.76
+        },
+        {
+          "word": "die",
+          "start": 6.76,
+          "end": 6.94
+        },
+        {
+          "word": "Türkei",
+          "start": 6.94,
+          "end": 7.32
+        },
+        {
+          "word": "dort",
+          "start": 7.32,
+          "end": 7.44
+        },
+        {
+          "word": "Kriegsschiffe",
+          "start": 7.44,
+          "end": 8.02
+        },
+        {
+          "word": "stoppen?",
+          "start": 8.02,
+          "end": 8.34
+        },
+        {
+          "word": "Diese",
+          "start": 8.54,
+          "end": 8.74
+        },
+        {
+          "word": "schmale",
+          "start": 8.74,
+          "end": 9.16
+        },
+        {
+          "word": "Mehränge",
+          "start": 9.16,
+          "end": 9.62
+        },
+        {
+          "word": "verbindet",
+          "start": 9.62,
+          "end": 10.14
+        },
+        {
+          "word": "das",
+          "start": 10.14,
+          "end": 10.36
+        },
+        {
+          "word": "Schwarze",
+          "start": 10.36,
+          "end": 10.8
+        },
+        {
+          "word": "Meer",
+          "start": 10.8,
+          "end": 11.06
+        },
+        {
+          "word": "mit",
+          "start": 11.06,
+          "end": 11.26
+        },
+        {
+          "word": "dem",
+          "start": 11.26,
+          "end": 11.4
+        },
+        {
+          "word": "Mittelmeer",
+          "start": 11.4,
+          "end": 12.02
+        },
+        {
+          "word": "und",
+          "start": 12.02,
+          "end": 12.22
+        },
+        {
+          "word": "damit",
+          "start": 12.22,
+          "end": 12.46
+        },
+        {
+          "word": "den",
+          "start": 12.46,
+          "end": 12.64
+        },
+        {
+          "word": "Weltmeeren.",
+          "start": 12.64,
+          "end": 13.12
+        },
+        {
+          "word": "Wer",
+          "start": 13.32,
+          "end": 13.42
+        },
+        {
+          "word": "hier",
+          "start": 13.42,
+          "end": 13.6
+        },
+        {
+          "word": "durchfährt,",
+          "start": 13.6,
+          "end": 14.1
+        },
+        {
+          "word": "braucht",
+          "start": 14.52,
+          "end": 14.68
+        },
+        {
+          "word": "die",
+          "start": 14.68,
+          "end": 14.84
+        },
+        {
+          "word": "Erlaubnis",
+          "start": 14.84,
+          "end": 15.28
+        },
+        {
+          "word": "aus",
+          "start": 15.28,
+          "end": 15.5
+        },
+        {
+          "word": "Ankara.",
+          "start": 15.5,
+          "end": 15.94
+        },
+        {
+          "word": "Der",
+          "start": 16.3,
+          "end": 16.38
+        },
+        {
+          "word": "Grund",
+          "start": 16.38,
+          "end": 16.58
+        },
+        {
+          "word": "ist",
+          "start": 16.58,
+          "end": 16.78
+        },
+        {
+          "word": "ein",
+          "start": 16.78,
+          "end": 16.94
+        },
+        {
+          "word": "fast",
+          "start": 16.94,
+          "end": 17.18
+        },
+        {
+          "word": "100",
+          "start": 17.18,
+          "end": 17.48
+        },
+        {
+          "word": "Jahre",
+          "start": 17.48,
+          "end": 17.72
+        },
+        {
+          "word": "alter",
+          "start": 17.72,
+          "end": 18.04
+        },
+        {
+          "word": "Vertrag,",
+          "start": 18.04,
+          "end": 18.44
+        },
+        {
+          "word": "das",
+          "start": 18.74,
+          "end": 18.82
+        },
+        {
+          "word": "Abkommen",
+          "start": 18.82,
+          "end": 19.3
+        },
+        {
+          "word": "von",
+          "start": 19.3,
+          "end": 19.52
+        },
+        {
+          "word": "Montreux",
+          "start": 19.52,
+          "end": 20.02
+        },
+        {
+          "word": "aus",
+          "start": 20.02,
+          "end": 20.18
+        },
+        {
+          "word": "dem",
+          "start": 20.18,
+          "end": 20.32
+        },
+        {
+          "word": "Jahr",
+          "start": 20.32,
+          "end": 20.54
+        },
+        {
+          "word": "1936.",
+          "start": 20.54,
+          "end": 21.66
+        },
+        {
+          "word": "Damals",
+          "start": 22.02,
+          "end": 22.36
+        },
+        {
+          "word": "gaben",
+          "start": 22.36,
+          "end": 22.68
+        },
+        {
+          "word": "die",
+          "start": 22.68,
+          "end": 22.76
+        },
+        {
+          "word": "Großmächte",
+          "start": 22.76,
+          "end": 23.3
+        },
+        {
+          "word": "der",
+          "start": 23.3,
+          "end": 23.44
+        },
+        {
+          "word": "Türkei",
+          "start": 23.44,
+          "end": 23.84
+        },
+        {
+          "word": "die",
+          "start": 23.84,
+          "end": 23.94
+        },
+        {
+          "word": "volle",
+          "start": 23.94,
+          "end": 24.24
+        },
+        {
+          "word": "Kontrolle",
+          "start": 24.24,
+          "end": 24.66
+        },
+        {
+          "word": "zurück.",
+          "start": 24.66,
+          "end": 24.98
+        },
+        {
+          "word": "Seitdem",
+          "start": 25.24,
+          "end": 25.72
+        },
+        {
+          "word": "gilt",
+          "start": 25.72,
+          "end": 25.9
+        },
+        {
+          "word": "eine",
+          "start": 25.9,
+          "end": 26.1
+        },
+        {
+          "word": "klare",
+          "start": 26.1,
+          "end": 26.44
+        },
+        {
+          "word": "Regel.",
+          "start": 26.44,
+          "end": 26.7
+        },
+        {
+          "word": "Handelsschiffe",
+          "start": 27.14,
+          "end": 27.74
+        },
+        {
+          "word": "dürfen",
+          "start": 27.74,
+          "end": 28.08
+        },
+        {
+          "word": "jederzeit",
+          "start": 28.08,
+          "end": 28.7
+        },
+        {
+          "word": "frei",
+          "start": 28.7,
+          "end": 28.92
+        },
+        {
+          "word": "passieren.",
+          "start": 28.92,
+          "end": 29.28
+        },
+        {
+          "word": "Bei",
+          "start": 29.28,
+          "end": 29.68
+        },
+        {
+          "word": "Kriegsschiffen",
+          "start": 29.68,
+          "end": 30.28
+        },
+        {
+          "word": "darf",
+          "start": 30.28,
+          "end": 30.44
+        },
+        {
+          "word": "die",
+          "start": 30.44,
+          "end": 30.6
+        },
+        {
+          "word": "Türkei",
+          "start": 30.6,
+          "end": 30.98
+        },
+        {
+          "word": "jedoch",
+          "start": 30.98,
+          "end": 31.1
+        },
+        {
+          "word": "streng",
+          "start": 31.1,
+          "end": 31.52
+        },
+        {
+          "word": "durchgreifen.",
+          "start": 31.52,
+          "end": 32.08
+        },
+        {
+          "word": "Im",
+          "start": 32.32,
+          "end": 32.44
+        },
+        {
+          "word": "Kriegsfall",
+          "start": 32.44,
+          "end": 32.9
+        },
+        {
+          "word": "kann",
+          "start": 32.9,
+          "end": 33.08
+        },
+        {
+          "word": "sie",
+          "start": 33.08,
+          "end": 33.2
+        },
+        {
+          "word": "die",
+          "start": 33.2,
+          "end": 33.32
+        },
+        {
+          "word": "Durchfahrt",
+          "start": 33.32,
+          "end": 33.82
+        },
+        {
+          "word": "sogar",
+          "start": 33.82,
+          "end": 33.94
+        },
+        {
+          "word": "komplett",
+          "start": 33.94,
+          "end": 34.34
+        },
+        {
+          "word": "blockieren.",
+          "start": 34.34,
+          "end": 34.86
+        },
+        {
+          "word": "Genau",
+          "start": 35.1,
+          "end": 35.34
+        },
+        {
+          "word": "das",
+          "start": 35.34,
+          "end": 35.58
+        },
+        {
+          "word": "macht",
+          "start": 35.58,
+          "end": 35.8
+        },
+        {
+          "word": "die",
+          "start": 35.8,
+          "end": 35.92
+        },
+        {
+          "word": "Türkei",
+          "start": 35.92,
+          "end": 36.3
+        },
+        {
+          "word": "geopolitisch",
+          "start": 36.3,
+          "end": 36.94
+        },
+        {
+          "word": "so",
+          "start": 36.94,
+          "end": 37.14
+        },
+        {
+          "word": "mächtig.",
+          "start": 37.14,
+          "end": 37.6
+        },
+        {
+          "word": "Ohne",
+          "start": 37.76,
+          "end": 38.02
+        },
+        {
+          "word": "ihren",
+          "start": 38.02,
+          "end": 38.16
+        },
+        {
+          "word": "Schlüssel",
+          "start": 38.16,
+          "end": 38.5
+        },
+        {
+          "word": "bleibt",
+          "start": 38.5,
+          "end": 38.76
+        },
+        {
+          "word": "jede",
+          "start": 38.76,
+          "end": 39.04
+        },
+        {
+          "word": "Flotte",
+          "start": 39.04,
+          "end": 39.46
+        },
+        {
+          "word": "im",
+          "start": 39.46,
+          "end": 39.56
+        },
+        {
+          "word": "Schwarzen",
+          "start": 39.56,
+          "end": 39.96
+        },
+        {
+          "word": "Meer",
+          "start": 39.96,
+          "end": 40.12
+        },
+        {
+          "word": "gefangen.",
+          "start": 40.12,
+          "end": 40.48
+        },
+        {
+          "word": "Eine",
+          "start": 40.96,
+          "end": 41.14
+        },
+        {
+          "word": "einzige",
+          "start": 41.14,
+          "end": 41.54
+        },
+        {
+          "word": "Mehränge",
+          "start": 41.54,
+          "end": 41.96
+        },
+        {
+          "word": "entscheidet",
+          "start": 41.96,
+          "end": 42.44
+        },
+        {
+          "word": "hier",
+          "start": 42.44,
+          "end": 42.64
+        },
+        {
+          "word": "über",
+          "start": 42.64,
+          "end": 42.88
+        },
+        {
+          "word": "globale",
+          "start": 42.88,
+          "end": 43.32
+        },
+        {
+          "word": "Macht.",
+          "start": 43.32,
+          "end": 43.5
+        }
+      ]
+    }
+  ]
+}

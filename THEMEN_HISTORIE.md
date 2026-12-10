@@ -42,6 +42,7 @@ Für **neue Reels** und **YouTube-Langvideos** gilt ab 13.10.2026: Politik steht
 - Mittwoch, 09.09.2026: Was ist Föderalismus?
 - KW47 (16.11.–22.11.2026): Warum darf die Schweiz keine Waffen liefern? — Themen-Editor FREI, neues 9:16 Short fertiggestellt
 - KW47 (16.11.–22.11.2026): Warum gehört die Antarktis keinem Land? — Themen-Editor FREI, neues 9:16 Short fertiggestellt
+- KW50 (07.12.–13.12.2026): Warum hat die Türkei die Kontrolle über den Bosporus? — Themen-Editor FREI, neues 9:16 Short fertiggestellt
 
 ### YouTube
 

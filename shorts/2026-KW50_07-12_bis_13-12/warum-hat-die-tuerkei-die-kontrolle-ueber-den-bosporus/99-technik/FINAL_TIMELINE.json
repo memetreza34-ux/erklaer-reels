@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-10T09:23:30.842Z",
+  "source": "measured-youtube-word-timings",
+  "audioMaster": "99-technik/YOUTUBE_AUDIO_MASTER.wav",
+  "alignmentEvidence": "99-technik/YOUTUBE_WORD_TIMINGS.json",
+  "cutLeadSeconds": 0.08,
+  "endHoldSeconds": 1.25,
+  "audioDurationSeconds": 43.7,
+  "images": [
+    {
+      "imageNumber": 1,
+      "startSeconds": 0,
+      "endSeconds": 3.36
+    },
+    {
+      "imageNumber": 2,
+      "startSeconds": 3.36,
+      "endSeconds": 5.66
+    },
+    {
+      "imageNumber": 3,
+      "startSeconds": 5.66,
+      "endSeconds": 8.46
+    },
+    {
+      "imageNumber": 4,
+      "startSeconds": 8.46,
+      "endSeconds": 10.98
+    },
+    {
+      "imageNumber": 5,
+      "startSeconds": 10.98,
+      "endSeconds": 13.24
+    },
+    {
+      "imageNumber": 6,
+      "startSeconds": 13.24,
+      "endSeconds": 16.22
+    },
+    {
+      "imageNumber": 7,
+      "startSeconds": 16.22,
+      "endSeconds": 18.66
+    },
+    {
+      "imageNumber": 8,
+      "startSeconds": 18.66,
+      "endSeconds": 21.94
+    },
+    {
+      "imageNumber": 9,
+      "startSeconds": 21.94,
+      "endSeconds": 25.16
+    },
+    {
+      "imageNumber": 10,
+      "startSeconds": 25.16,
+      "endSeconds": 27.06
+    },
+    {
+      "imageNumber": 11,
+      "startSeconds": 27.06,
+      "endSeconds": 29.2
+    },
+    {
+      "imageNumber": 12,
+      "startSeconds": 29.2,
+      "endSeconds": 32.24
+    },
+    {
+      "imageNumber": 13,
+      "startSeconds": 32.24,
+      "endSeconds": 35.02
+    },
+    {
+      "imageNumber": 14,
+      "startSeconds": 35.02,
+      "endSeconds": 37.68
+    },
+    {
+      "imageNumber": 15,
+      "startSeconds": 37.68,
+      "endSeconds": 40.88
+    },
+    {
+      "imageNumber": 16,
+      "startSeconds": 40.88,
+      "endSeconds": 44.95
+    }
+  ]
+}
